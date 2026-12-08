@@ -33,7 +33,7 @@ I use analytical thinking and technical tools to turn complex business questions
 ## Connect
 
 - GitHub: https://github.com/NicholasPJewell
-- LinkedIn: [Add your LinkedIn URL]
+- LinkedIn: Nicholas-Jewell
 
 ---
 
